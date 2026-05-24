@@ -62,7 +62,7 @@ zeus-app/
 ## Instruções de Execução
 **Pré-requisitos:** Node.js (v18 ou superior), npm (v9 ou superior), Expo Go instalado no celular
 
-**Passo a passo:** Clone o repositório: git clone https://github.com/chrismlps/trilha_mobile_compJ.git
+**Passo a passo:** Clone o repositório: git clone https://github.com/chrismlps/projetomobile_compjunior.git
 cd trilha_mobile_compJ
 Instale as dependências: npm install --legacy-peer-deps
 Inicie o projeto: npx expo start
