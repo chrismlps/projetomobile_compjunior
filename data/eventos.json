@@ -1,0 +1,4 @@
+[
+  { "id": "1", "nome": "Reunião Geral", "data": "2026-06-01", "local": "Sala A", "descricao": "Reunião mensal da empresa" },
+  { "id": "2", "nome": "Workshop React Native", "data": "2026-06-15", "local": "Lab Informática", "descricao": "Capacitação em mobile" }
+]

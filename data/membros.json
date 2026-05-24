@@ -1,0 +1,5 @@
+[
+  { "id": "1", "nome": "Ana Silva", "cargo": "Diretora", "email": "ana@compjunior.com", "telefone": "99999-0001" },
+  { "id": "2", "nome": "Bruno Costa", "cargo": "Gerente de Projetos", "email": "bruno@compjunior.com", "telefone": "99999-0002" },
+  { "id": "3", "nome": "Carla Mendes", "cargo": "Desenvolvedora", "email": "carla@compjunior.com", "telefone": "99999-0003" }
+]

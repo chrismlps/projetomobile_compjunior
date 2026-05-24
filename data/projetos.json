@@ -1,0 +1,4 @@
+[
+  { "id": "1", "nome": "App Zeus", "cliente": "Comp Júnior", "status": "Em andamento", "inicio": "2026-01-01", "fim": "2026-07-01" },
+  { "id": "2", "nome": "Site Institucional", "cliente": "Empresa X", "status": "Concluído", "inicio": "2025-10-01", "fim": "2026-01-01" }
+]

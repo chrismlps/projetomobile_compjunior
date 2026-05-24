@@ -1,0 +1,4 @@
+[
+  { "id": "1", "membro": "Bruno Costa", "motivo": "Falta em reunião", "data": "2026-05-10", "status": "Pendente" },
+  { "id": "2", "membro": "Carla Mendes", "motivo": "Atraso na entrega", "data": "2026-04-20", "status": "Resolvida" }
+]

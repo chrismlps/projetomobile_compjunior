@@ -1,0 +1,4 @@
+[
+  { "id": "1", "nome": "Empresa X", "email": "contato@empresax.com", "telefone": "99999-1001", "cidade": "Lavras" },
+  { "id": "2", "nome": "Startup Y", "email": "contato@startupy.com", "telefone": "99999-1002", "cidade": "Belo Horizonte" }
+]
